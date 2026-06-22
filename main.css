@@ -1,0 +1,111 @@
+:root {
+    --c-rojo: #ff3232;
+    --c-rojo2: #b80000;
+    --c-rojooscuro: #680000;
+    --c-rojocafe: #4d1515;
+    --c-rojopalido: #ddabab;
+}
+
+body{
+    background-color: var(--c-rojocafe);
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    max-width: 100vw;
+}
+
+p{margin:0;}
+
+/* Fuentwes */
+.rowdies-regular /*puntos cuadrados*/ {
+  font-family: "Rowdies", sans-serif; font-weight: 400; font-style: normal;
+}
+.rubik-iso-regular /*parece maquina de escribir*/ {
+  font-family: "Rubik Iso", system-ui; font-weight: 400; font-style: normal;
+}
+.rubik-distressed-regular /*parece maquina de escribir legible*/ {
+  font-family: "Rubik Distressed", system-ui; font-weight: 400; font-style: normal;
+}
+
+
+.main_cont {
+    clip-path: polygon(0% 0%, 100% 0%, 100% 30%, 0% 100%); 
+    background-color: var(--c-rojopalido); 
+    width: 100vw; 
+    height: 65vh;
+    overflow: hidden;
+}
+.main_botonos{
+    background-color: aqua;
+    height: 55vh;
+    width: 15vw;
+    position:relative;
+    box-sizing: border-box;
+    word-break: break-all;
+    background-size: cover;
+    background-blend-mode: hue ;
+    background-position-x: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: 0.5s;
+}
+.main_botonos:hover{
+    background-color: aqua;
+    background-blend-mode: normal ;
+    color: white;
+    height: 60vh;
+}
+.main_label_botonos{
+    position:absolute; bottom: 15%;padding: 20px;
+}
+.main_title{
+    font-size: 1.5rem; 
+    color: white; 
+    text-align: center; 
+    padding: 0.5rem 10px
+}
+.main_cont_botonos{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:space-evenly;
+    width: 65vw;
+    position: absolute;
+    top: 5vw;
+    right: 2vw;
+}
+.bar{
+    background-color: var(--c-rojooscuro);
+    margin:0;
+    height: auto;
+    width: 100vw;
+    position: sticky;
+}
+.bar_2{
+    background-color: var(--c-rojopalido);
+}
+
+.distribucion_vertical{
+    display:flex;
+    flex-direction: column;
+}
+
+@media (orientation: portrait) {
+    .main_cont{
+        height: 30vh;
+        clip-path: polygon(0% 0%, 100% 0%, 100% 50%, 0% 100%); 
+    }
+    .main_botonos{
+    height: 25vh;
+    width: 30vw;
+    }
+    .main_label_botonos{bottom: 7%;padding: 10px}
+    .main_botonos:hover{
+        height: 30vh;
+    }
+    .main_cont_botonos{
+        width: 100vw;
+        top: 35vw;
+        right: 0;
+    }
+}
