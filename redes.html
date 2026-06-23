@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" type="image/png" href="img/icon/page_icon.png">
+    <title>¡Encuentrame!</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css"> <!--Estilo-->
+    <!--Fuente-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rowdies:wght@300;400;700&family=Rubik+Distressed&family=Rubik+Iso&display=swap" rel="stylesheet">
+    <!--Fuentes-->
+    <script src="index.js"></script>
+    <style>
+        
+        .main_botonos{
+            background-color: rgb(0, 217, 255);
+            height: 40vh;
+            margin-top: 1vh;
+            }
+        .main_botonos:hover{ height: 45vh;}
+        .portada1{
+            right: 60vw;
+            top: 0vh;
+            opacity: 0;
+            height: 100%; width: auto; position:absolute;
+            transition-duration: 1s;
+        }
+        .portada1:hover{cursor: pointer;rotate: -6deg;}
+        .portada2{
+            right: 0vw;
+            opacity: 1;
+        }
+        .main_cont_botonos{
+            position:static;
+        }
+        .main_cont_decor{
+            top: -30%;
+            right: 100%;
+            left: 0;
+            rotate: 15deg;
+        }
+        
+        @media (orientation: portrait){
+            .portada1{
+                top: 44vh;
+                height: 40%;
+            }
+            .main_cont_botonos{
+                flex-direction: column;
+                align-items:normal;
+                width: 80vw;
+                right: auto;
+                box-sizing: border-box;
+                margin: 0; padding: 0;
+            }
+            .main_botonos{
+                background-color: rgb(0, 217, 255);
+                height: 10vh;
+                width: 95%;
+                left:5%;
+            }
+            .main_botonos:hover{ height: 15vh;}
+            .main_label_botonos{margin-left: 3vh;}
+
+            .botonos_chicos{
+                width: 78%;
+            }
+
+            .main_cont_decor{
+                top: -15%;
+                right: 100%;
+                left: 0;
+                rotate: 25deg;
+                background-size: 28vh 56vh;
+            }
+            @keyframes moverpuntos {
+                from {
+                    background-position: 28vh 0;
+                }
+                to {
+                    background-position: 0 0;
+                }
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="bar" style="z-index: 6; position: fixed;">
+        <div style="position: relative;">
+            <div class="bar" style="position: relative;">
+                <p class="rowdies-regular main_title" >PixelPiña</p> 
+            </div>
+            <div id="boton_menu" class="bar_plus bar_botono rowdies-light">&equiv;</div>
+            <div id="menu" class="bar_cont_botono">
+                <a href="index.html" class="bar_botono rowdies-light">
+                    Inicio
+                </a>
+
+            </div>
+        </div>
+    </div>
+    <div style="height: 8vh;"></div> <!--separador-->
+    <div style="position: absolute;z-index: -1; ">
+        <div style="width: 100vw; position: relative;"> <!--Contenedor de inicio de dashboard-->
+            <div class="main_cont" style="clip-path: polygon(40% 0%, 100% 0%, 100% 100%, 70% 90%); height: 100vh; margin-bottom: 0;"> 
+                <div class="main_cont_decor"></div>
+                <img src="img/assets/PIPA1.png" id="portada" class="portada1">
+            </div>
+        </div>
+    </div>
+
+    <div class="main_cont_botonos" style="right: auto; left:0;margin-top: 5vh;">
+        <div class="main_botonos " style="clip-path: polygon(0% 0%, 100% 5%, 95% 100%, 5% 95%);background-image: url('img/assets/btn_insta.png')">
+            <p class="rubik-distressed-regular main_label_botonos" style="font-size: 1.4rem; ">
+                INSTAGRAM
+            </p>
+        </div>
+        <div class="main_botonos" style="clip-path: polygon(0% 5%, 95% 2%, 97% 97%, 0% 95%);background-image: url('img/assets/btn_tiktok.png')">
+            <p class="rubik-distressed-regular main_label_botonos" style="font-size: 1.8rem; ">
+                TIKTOK
+            </p>
+        </div>
+        <div class="main_botonos" style="clip-path: polygon(5% 0%, 98% 0%, 100% 95%, 0% 100%);background-image: url('img/assets/btn_comics.png')">
+            <p class="rubik-distressed-regular main_label_botonos" style="font-size: 1.9rem; ">
+                YOUTUBE
+            </p>
+        </div>
+    </div>
+    <div class="main_cont_botonos" style="right: auto; left:0;">
+        <div class="main_botonos " style="clip-path: polygon(2% 5%, 98% 3%, 100% 98%, 5% 95%);background-image: url('img/assets/btn_char.png')">
+            <p class="rubik-distressed-regular main_label_botonos" style="font-size: 1.4rem; ">
+                NEWGROUNDS
+            </p>
+        </div>
+        <div class="main_botonos botonos_chicos" style="clip-path: polygon(8% 0%, 95% 5%, 94% 97%, 0% 100%);background-image: url('img/assets/btn_dib.png')">
+            <p class="rubik-distressed-regular main_label_botonos " style="font-size: 1.8rem; ">
+                GITHUB
+            </p>
+        </div>
+        <div class="main_botonos botonos_chicos" style="clip-path: polygon(5% 0%, 98% 0%, 90% 95%, 5% 98%);background-image: url('img/assets/btn_kofi.png')">
+            <p class="rubik-distressed-regular main_label_botonos " style="font-size: 1.9rem; ">
+                Ko-Fi
+            </p>
+        </div>
+    </div>
+    <div style="height: 12vh;"></div> <!--separador-->
+</body>
+</html>

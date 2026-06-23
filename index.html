@@ -16,32 +16,68 @@
     <style>
         .portada1{
             left: 60vw;
+            top: 0vh;
             opacity: 0;
-            height: 100%; width: auto; position:relative;
+            height: 100%; width: auto; position:absolute;
             transition-duration: 1s;
         }
+        .portada1:hover{cursor: pointer;rotate: -6deg;}
         .portada2{
             left: 0vw;
             opacity: 1;
         }
-        .portada1:hover{
-            cursor: pointer;
-            rotate: -6deg;
+        .portada2g{
+            left: 300px;
+            opacity: 1;
+            transition-duration: 1s;
         }
+        .portada2g:hover{top:-5vh}
+        
+        .let-dinamica{
+            font-size: 1.4rem
+        }
+        .img-dinamica{
+            max-width: 300px; margin: 0 50px;
+        }
+        @media (orientation: portrait){
+            .let-dinamica{
+            font-size: 1rem
+            }
+            .img-dinamica{
+                max-width: 200px; margin: 0 20px;
+            }
+            .portada2g{
+            left: 200px;
+            opacity: 1;
+        }
+        }
+        
     </style>
 </head>
 <body>
-    <div class="bar bar_2" style="position: fixed;z-index: 4;">
+    <div class="bar" style="z-index: 4; position: fixed;">
         <p class="rowdies-regular main_title">PixelPiña</p>
     </div>
-    <div class="bar">
-        <p class="rowdies-regular main_title">PixelPiña w.i.p.</p>
+    <div style="z-index: 6; position: relative;">
+        <div class="bar" style="position: relative;">
+            <p class="rowdies-regular main_title" >PixelPiña w.i.p.</p> 
+        </div>
+        <div id="boton_menu" class="bar_plus bar_botono rowdies-light">&equiv;</div>
+        <div id="menu" class="bar_cont_botono">
+            <div class="bar_botono rowdies-light">¿Que puedo hacer?</div>
+            <a href="redes.html" class="bar_botono rowdies-light">
+                Contacto
+            </a>
+            
+        </div>
     </div>
-    
 
     <div style="width: 100vw; position: relative;z-index: 5;"> <!--Contenedor de inicio de dashboard-->
         <div class="main_cont"> 
+            <div class="main_cont_decor"></div>
             <img src="img\assets\pixelpina.png" id="portada" class="portada1">
+            <img src="img\assets\pixelpina_ghost.png" id="portada_g" class="portada1">
+            
         </div>
         <div class="main_cont_botonos">
             <div class="main_botonos " style="clip-path: polygon(0% 0%, 100% 5%, 95% 100%, 5% 95%);background-image: url('img/assets/btn_char.png')">
@@ -61,35 +97,32 @@
             </div>
         </div>
     </div>
-    <div style="position: relative; height: auto;"> <!--Contenedor de inicio de boutm-->
-        <div class="main_boutm"style="height: inherit;"><div class="main_boutm" style="background-image: url('img/assets/bar.png'); background-size: 100px 25%; padding: 30px 0;">
+    <div style="position: relative; height: auto;"> <!--Contenedor de inicio de bienvenido-->
+        <div class="main_boutm"style="height: inherit;"><div class="main_boutm" style="background-image: url('img/assets/bar.png'); background-size: 100px 25%; padding: 20px 0;">
             <div class="main_boutm autom" style="padding-top: 10px;"> 
                 <div>
-                    <p class="rubik-iso-regular main_title" style="font-size: 1.8rem;">¡BIENVENID@!</p>
-                    <p class="rowdies-light" style="padding: 0 20px; font-size: 1.3rem; color: white;">
+                    <p class="rubik-iso-regular main_title" style="font-size: 2rem;">¡BIENVENID@!</p>
+                    <p class="rowdies-light let-dinamica" style="padding: 0 20px; color: white;">
                         Me presento, soy PIXELPIÑA, illustrador y animador digital facinado por 
                         el diseño de personajes.<br>
                         Soy un tipo al que le gusta hacer doodles en su tiempo libre, sientete 
-                        en confianza de hablarme desde instagram, mi inbox suele estar vacío.<br>
+                        en confianza de <a href="https://www.instagram.com/pixelpina_/" style=" color: white;">hablarme desde instagram</a>, mi inbox suele estar vacío.<br>
                         Actualmente estoy trabajando en las animaciones para ´La Cabina de Janet´
                         <br><br>
                     </p>
                 </div>
                 <div>
-                    <img src="img/assets/PIPA1.png" style="max-width: 300px; margin: 0 50px;">
+                    <img src="img/assets/PIPA1.png" class="img-dinamica">
                 </div>
             </div>
         </div></div>
     </div>
+
     
     
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 </body>
-<footer>
-    <div class="fool rowdies-regular" style="font-size: 1.1rem">
-        No intentes enamorarte de tu arte. ¡Enamórate de tu proceso! Eso es lo que te diferenciará siempre de otras personas.
-    </div>
-</footer>
+
 
 </html>
