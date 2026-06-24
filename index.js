@@ -21,6 +21,15 @@ document.addEventListener("DOMContentLoaded", () => {
     botonMenu.classList.toggle("rotated");
 
   });
+
+  const botonMenu2 = document.getElementById("boton_menu2");
+  const menu2 = document.getElementById("menu2");
+  botonMenu2.addEventListener("click", () => {
+    // Intercambia las clases (las pone si no están, las quita si ya están)
+    menu2.classList.toggle("bar_cont_botono_mostrado");
+    botonMenu2.classList.toggle("rotated");
+
+  });
 });
 
 

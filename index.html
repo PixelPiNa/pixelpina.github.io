@@ -39,7 +39,20 @@
         .img-dinamica{
             max-width: 300px; margin: 0 50px;
         }
+        .vidio{
+            max-width:33%;
+            height: 100%;
+            display:flex;
+            align-items: center;
+            top:0;
+            left:0;
+            overflow: hidden;
+        }
+        .vidiointerno{
+            width: 100%;
+        }
         @media (orientation: portrait){
+            .vidio{width: 100%; height: 30vh; max-width:100%;}
             .let-dinamica{
             font-size: 1rem
             }
@@ -56,7 +69,25 @@
 </head>
 <body>
     <div class="bar" style="z-index: 4; position: fixed;">
-        <p class="rowdies-regular main_title">PixelPiña</p>
+        <div style="position: relative;">
+            <div class="bar" style="position: relative;">
+                <a href="index.html"><p  class="rowdies-regular main_title" >PixelPiña</p></a>
+            </div>
+            <div id="boton_menu2" class="bar_plus bar_botono rowdies-light">&equiv;</div>
+            <!--Botones de la barra-->
+            <div id="menu2" class="bar_cont_botono">
+                <a href="comics.html" class="bar_botono rowdies-light">
+                    Comics
+                </a>
+                <a href="oc.html" class="bar_botono rowdies-light">
+                    Personajes
+                </a>
+                <a href="Dibujos.html" class="bar_botono rowdies-light">
+                    Dibujos
+                </a>
+
+            </div>
+        </div>
     </div>
     <div style="z-index: 6; position: relative;">
         <div class="bar" style="position: relative;">
@@ -64,9 +95,11 @@
         </div>
         <div id="boton_menu" class="bar_plus bar_botono rowdies-light">&equiv;</div>
         <div id="menu" class="bar_cont_botono">
-            <div class="bar_botono rowdies-light">¿Que puedo hacer?</div>
+            <a href="logro.html" class="bar_botono rowdies-light">
+                ¿Que puedo hacer?
+            </a>
             <a href="redes.html" class="bar_botono rowdies-light">
-                Contacto
+                Redes
             </a>
             
         </div>
@@ -80,21 +113,21 @@
             
         </div>
         <div class="main_cont_botonos">
-            <div class="main_botonos " style="clip-path: polygon(0% 0%, 100% 5%, 95% 100%, 5% 95%);background-image: url('img/assets/btn_char.png')">
+            <a href="oc.html" class="main_botonos " style="clip-path: polygon(0% 0%, 100% 5%, 95% 100%, 5% 95%);background-image: url('img/assets/btn_char.png')">
                 <p class="rubik-distressed-regular main_label_botonos" style="font-size: 1.4rem; " >
                     ORIGINAL<br>CHARACTERS
                 </p>
-            </div>
-            <div class="main_botonos" style="clip-path: polygon(0% 5%, 95% 2%, 97% 97%, 0% 95%);background-image: url('img/assets/btn_dib.png')">
+            </a>
+            <a  href="Dibujos.html" class="main_botonos" style="clip-path: polygon(0% 5%, 95% 2%, 97% 97%, 0% 95%);background-image: url('img/assets/btn_dib.png')">
                 <p class="rubik-distressed-regular main_label_botonos" style="font-size: 1.8rem; ">
                     DIBUJOS
                 </p>
-            </div>
-            <div class="main_botonos" style="clip-path: polygon(5% 0%, 98% 0%, 100% 95%, 0% 100%);background-image: url('img/assets/btn_comics.png')">
+            </a>
+            <a  href="comics.html" class="main_botonos" style="clip-path: polygon(5% 0%, 98% 0%, 100% 95%, 0% 100%);background-image: url('img/assets/btn_comics.png')">
                 <p class="rubik-distressed-regular main_label_botonos" style="font-size: 1.9rem; ">
                     COMICS
                 </p>
-            </div>
+            </a>
         </div>
     </div>
     <div style="position: relative; height: auto;"> <!--Contenedor de inicio de bienvenido-->
@@ -106,7 +139,8 @@
                         Me presento, soy PIXELPIÑA, illustrador y animador digital facinado por 
                         el diseño de personajes.<br>
                         Soy un tipo al que le gusta hacer doodles en su tiempo libre, sientete 
-                        en confianza de <a href="https://www.instagram.com/pixelpina_/" style=" color: white;">hablarme desde instagram</a>, mi inbox suele estar vacío.<br>
+                        en confianza de <a href="https://www.instagram.com/pixelpina_/" style="text-decoration: underline; color: white;">hablarme desde instagram</a>,
+                        mi inbox suele estar vacío (solo promete no enviarme reels).<br>
                         Actualmente estoy trabajando en las animaciones para ´La Cabina de Janet´
                         <br><br>
                     </p>
@@ -119,6 +153,33 @@
     </div>
 
     
+    
+    <div style="clip-path: polygon(3% 5%, 98% 3%, 100% 100%, 1% 95%); margin: 50px 0;"> <!--Contenedor de introduccion a lo que soy capaz de hacer-->
+        <div class="contenedor_basico autom" style="position: relative; justify-content:space-between; padding: 0;">
+            <div class="vidio">
+                <video autoplay loop muted playsinline loading="lazy" class="vidiointerno">
+                    <source src="img/assets/demo.mp4" type="video/mp4">
+                    Aquí iría un demo si pudiera cargar
+                </video>
+            </div>
+            <div style="margin: 50px 20px;">
+                <p class="rubik-iso-regular main_title" style="font-size: 2rem;">Mi trabajo</p>
+                <p class="rowdies-light let-dinamica" style="padding: 0 20px; color: white;">
+                    Ilustraciones, Dibujos, Animaciones, Pequeños (Muy pequeños) Juegos, y diseño web.
+                    ¡Me enfoco en no enfocarme!
+                </p>
+                <div class="ordenamiento_basico">
+                    <a href="Dibujos.html" class="botono_basico rowdies-light">
+                        Ejemplos de mi trabajo
+                    </a>
+                    <a href="logro.html" class="botono_basico rowdies-light">
+                        ¿Que puedo hacer?
+                    </a>
+                </div>
+            </div>
+            
+        </div>
+    </div>
     
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
