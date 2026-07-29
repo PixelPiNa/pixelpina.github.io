@@ -4,6 +4,9 @@
     --c-rojooscuro: #680000;
     --c-rojocafe: #4d1515;
     --c-rojopalido: #ddabab;
+    --c-negro:#000000;
+    --c-blanco:#ffffff;
+    transition: 0.5s ease;
 }
 
 html,
@@ -27,7 +30,7 @@ a{text-decoration: none;}
   font-family: "Rowdies", sans-serif; font-weight: 400; font-style: normal;
 }
 .rowdies-light {
-  font-family: "Rowdies", sans-serif;font-weight: 250;font-style: normal;
+  font-family: "Rowdies", sans-serif;font-weight: lighter;font-style: normal;
 }
 .rubik-iso-regular /*parece maquina de escribir*/ {
   font-family: "Rubik Iso", system-ui; font-weight: 400; font-style: normal;
@@ -174,7 +177,7 @@ a{text-decoration: none;}
 
 
 .ordenamiento_basico{
-    display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 50px;
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 50px;align-items: center;
 }
 .botono_basico{
     background-color: var(--c-rojocafe);
@@ -189,6 +192,30 @@ a{text-decoration: none;}
     color: black;
     border-radius: 5px;
     clip-path: polygon(0% 5%, 99% 5%, 95% 100%, 3% 95%); 
+}
+
+.botono_oc{
+    clip-path: polygon(8% 8%, 92% 8%, 92% 92%, 8% 92%);
+    width: 13vh;
+    height: 20vh;
+    background-color: var(--c-rojocafe);
+    text-align: center;
+    line-height: 30vh;
+    transition: 0.2s;
+    color: var(--c-rojo2);
+}
+.botono_oc:hover{
+    clip-path: polygon(0% 0%, 100% 7%, 96% 98%, 3% 90%);
+    background-color: var(--c-rojo);
+    color: var(--c-blanco);
+    rotate: 4deg;
+}
+.cont_descripcion{
+    clip-path: polygon(12% 5%, 95% 3%, 94% 93%, 0% 95%);
+    height: 90vh; width: 10vw;
+    background-color: var(--c-rojopalido);
+    transition-duration: 0.5s;
+    color: black;
 }
 
 
